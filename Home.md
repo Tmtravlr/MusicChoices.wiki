@@ -47,7 +47,7 @@ Here is a list of all of the json tags you can add in the sounds.json file to ch
 | ["Biomes"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biomes) | The music tracks will only play if you are in the specified biomes.
 | ["Biome Types"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biome_types) | The music tracks will only play if you are in the specified forge biome types.
 | ["Dimensions"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimensions) | The music tracks will only play if you are in the specified dimensions.
-| ["Dimension Blacklist"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimension_blacklist) | The music tracks will **not** play if you are in the specified dimensions.
+| ["Dimension Blacklist"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimension_blacklist) | The music tracks will **not** play if you are in the specified dimensions. Useful for mods like Mystcraft that add dimensions dynamically (so you can add music tracks that play in those but not the overworld and such).
 | ["Lighting"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#lighting) | Specify what lighting you want this music to play in.
 | ["Entities"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#entities) | The music tracks will only play if you are within 16 meters of the specified entities.
 | ["Blocks"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#blocks) | The music tracks will only play if you are within 16 meters of the specified blocks.
