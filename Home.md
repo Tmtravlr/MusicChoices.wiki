@@ -1,4 +1,4 @@
-Music Choices
+[Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
 =============
 ###### By Tmtravlr
 
@@ -7,9 +7,9 @@ Music Choices
 Welcome to the Music Choices Wiki! Here I'll provide some instructions and directions about what this mod does and how to use it.
 
 Table of Contents:  
-* Description
-* Installing and Setting Up  
-* List of All Types to Add in sounds.json
+* [Description](https://github.com/Tmtravlr/MusicChoices/wiki#description)
+* [Installing and Setting Up](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)
+* [List of All Types to Add in sounds.json](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)
 
 ***
 
@@ -33,21 +33,21 @@ First of all, here are some quick tutorials for setting up the mod.
 
 Here is a list of all of the json tags you can add in the sounds.json file to change where the music plays.
 
-| Name | Type | Possible Values | Default | Example | Description |
-| -----|:----:|:---------------:|:-------:|:-------:| -----------:|
-| "Weight" | integer | Integer bigger than 0. Ex: 1, 2, 3, ect. | 1 | `"Weight": 10` | The chance of this music track playing (higher means more likely). It's compared to the weights of other music tracks playing in the same situation.
-| "Overlap" | boolean | true, false | false | `"Overlap": true` | If this is true, when this music plays it will not stop any music currently playing. It's mostly useful for "event" music like the achievement music.
-| "Menu" | boolean | true, false | false | `"Menu": true` | If this is true, this music track will only play in the main menu.
-| "Credits" | boolean | true, false | false | `"Credits": true` | If this is true, this music track will only play when the credits run.
-| "Boss" | list of tags | List of tags in the format [ { "Entity": "Entity's Name", "Data": "Entity NBT (optional)" },... ] | Empty | `"Boss": [ { "Entity":"WitherBoss" }, { "Entity":"Zombie", "Data": "{CustomName:"Bob the Destroyer"}" ]` | This music track will play when you fight a boss of the specified types and NBT if you include it. The track will play when you look at the boss and will continue until you move away from the boss or you kill it.
-| "Victory" | list of tags | List of tags in the format [ { "Entity": "Entity's Name", "Data": "Entity NBT (optional)" },... ]| Empty | `"Victory": [ { "Entity":"WitherBoss" }, { "Entity":"Zombie", "Data": "{CustomName:"Bob the Destroyer"}" ]` | This music track will play when you kill a boss of the specified type and NBT if you include it. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
-| "Achievement" | list of Strings | List containing names of achievements. Alternately, you can just put "Achievement": "all" to make it play for all achievements. | Empty | `"Achievement": [ "achievement.buildWorkBench", "achievement.diamonds" ]` or `"Achievement": "all"` | Plays a music track when you get the specified achievements.
-| "Death" |
-| "Respawn" |
-| "Creative" |
-| "Biome" |
-| "Biome Type" |
-| "Dimension" |
-| "Light" |
-| "Entity" |
-| "Block" |
+| Name | Description |
+| -----| -----------:|
+| ["Weight"](https://github.com/Tmtravlr/MusicChoices/wiki/Weight) | The chance of this music track playing (higher means more likely). It's compared to the weights of other music tracks playing in the same situation.
+| ["Overlap"](https://github.com/Tmtravlr/MusicChoices/wiki/Overlap) | If this is true, when this music plays it will not stop any music currently playing. It's mostly useful for "event" music like the achievement music.
+| ["Menu"](https://github.com/Tmtravlr/MusicChoices/wiki/Menu) | If this is true, this music track will only play in the main menu.
+| ["Credits"](https://github.com/Tmtravlr/MusicChoices/wiki/Credits) | If this is true, this music track will only play when the credits run.
+| ["Boss"](https://github.com/Tmtravlr/MusicChoices/wiki/Boss) | This music track will play when you fight a boss of the specified types and NBT if you include it. The track will play when you look at the boss and will continue until you move away from the boss or you kill it.
+| ["Victory"](https://github.com/Tmtravlr/MusicChoices/wiki/Victory) | This music track will play when you kill a boss of the specified type and NBT if you include it. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
+| ["Achievement"](https://github.com/Tmtravlr/MusicChoices/wiki/Achievement) | Plays a music track when you get the specified achievements.
+| ["Death"](https://github.com/Tmtravlr/MusicChoices/wiki/Death) |
+| ["Respawn"](https://github.com/Tmtravlr/MusicChoices/wiki/Respawn) |
+| ["Creative"](https://github.com/Tmtravlr/MusicChoices/wiki/Creative) |
+| ["Biome"](https://github.com/Tmtravlr/MusicChoices/wiki/Biome) |
+| ["Biome Type"](https://github.com/Tmtravlr/MusicChoices/wiki/Biome_Type) |
+| ["Dimension"](https://github.com/Tmtravlr/MusicChoices/wiki/Dimension) |
+| ["Light"](https://github.com/Tmtravlr/MusicChoices/wiki/Light) |
+| ["Entity"](https://github.com/Tmtravlr/MusicChoices/wiki/Entity) |
+| ["Block"](https://github.com/Tmtravlr/MusicChoices/wiki/Block) |
