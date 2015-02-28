@@ -35,19 +35,19 @@ Here is a list of all of the json tags you can add in the sounds.json file to ch
 
 | Name | Description |
 | -----| -----------:|
-| ["Weight"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#weight) | The chance of this music track playing (higher means more likely). It's compared to the weights of other music tracks playing in the same situation.
-| ["Overlap"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#overlap) | If this is true, when this music plays it will not stop any music currently playing. It's mostly useful for "event" music like the achievement music.
-| ["Menu"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#menu) | If this is true, this music track will only play in the main menu.
-| ["Credits"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#credits) | If this is true, this music track will only play when the credits run.
-| ["Boss"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#boss) | This music track will play when you fight a boss of the specified types and NBT if you include it. The track will play when you look at the boss and will continue until you move away from the boss or you kill it.
-| ["Victory"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#victory) | This music track will play when you kill a boss of the specified type and NBT if you include it. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
-| ["Achievement"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#achievement) | Plays a music track when you get the specified achievements.
-| ["Death"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#death) |
-| ["Respawn"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#respawn) |
-| ["Creative"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#creative) |
-| ["Biome"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biome) |
-| ["Biome Type"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biome_type) |
-| ["Dimension"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimension) |
-| ["Light"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#light) |
-| ["Entity"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#entity) |
-| ["Block"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#block) |
+| ["Weight"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#weight) | The chance of the music track playing (higher means more likely). It's compared to the weights of other music tracks playing in the same situation.
+| ["Overlap"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#overlap) | If this is true, when the music plays it will not stop any music currently playing. It's mostly useful for "event" music like the achievement music.
+| ["Menu"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#menu) | If this is true, the music track will only play in the main menu.
+| ["Credits"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#credits) | If this is true, the music track will only play when the credits run.
+| ["Boss"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#boss) | The music track will play when you fight a boss of the specified types and NBT if you include it. The track will play when you look at the boss and will continue until you move away from the boss or you kill it.
+| ["Victory"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#victory) | The music track will play when you kill a boss of the specified type and NBT if you include it. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
+| ["Achievements"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#achievements) | Plays a music track when you get the specified achievements.
+| ["Event"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#event) | The music track will play when a certain event happens.
+| ["Creative"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#gamemode) | Specify what gamemode(s) you need to be for this music to play.
+| ["Biomes"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biomes) | The music tracks will only play if you are in the specified biomes.
+| ["Biome Types"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biome_types) | The music tracks will only play if you are in the specified forge biome types.
+| ["Dimensions"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimensions) | The music tracks will only play if you are in the specified dimensions.
+| ["Dimension Blacklist"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimension_blacklist) | The music tracks will **not** play if you are in the specified dimensions.
+| ["Lighting"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#lighting) | Specify what lighting you want this music to play in.
+| ["Entities"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#entities) | The music tracks will only play if you are within 16 meters of the specified entities.
+| ["Blocks"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#blocks) | The music tracks will only play if you are within 16 meters of the specified blocks.
