@@ -1,0 +1,26 @@
+[Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
+=============
+###### By Tmtravlr
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+### "Weight"
+
+***
+
+**Description:** The chance of this music track playing (higher means more likely). It's compared to the weights of other music tracks playing in the same situation.
+
+**Type:** integer
+
+**Possible Values:** Integer bigger than 0. Ex: 1, 2, 3, ect.
+
+**Default:** 1
+
+**Example:**  
+`"Weight": 10`
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
