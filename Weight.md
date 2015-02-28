@@ -18,8 +18,7 @@
 
 **Default:** 1
 
-**Example:**  
-`"Weight": 10`
+**Example:**`"Weight": 10`
 
 ***
 
