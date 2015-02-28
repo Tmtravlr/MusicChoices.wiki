@@ -4,6 +4,8 @@
 
 ***
 
+# Properties
+
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "Weight"
@@ -19,6 +21,10 @@
 **Default:** 1
 
 **Example:** `"Weight": 10`
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
