@@ -18,7 +18,23 @@
 
 **Default:** 1
 
-**Example:**`"Weight": 10`
+**Example:** `"Weight": 10`
+
+***
+
+### "Overlap"
+
+***
+
+**Description:** If this is true, when this music plays it will not stop any music currently playing. It's mostly useful for "event" music like the achievement music.
+
+**Type:** boolean
+
+**Possible Values:** true, false
+
+**Default:** false
+
+**Example:** `"Overlap": true`
 
 ***
 
