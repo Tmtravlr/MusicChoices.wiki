@@ -43,11 +43,11 @@ Here is a list of all of the json tags you can add in the sounds.json file to ch
 | ["Victory"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#victory) | The music track will play when you kill a boss of the specified type and NBT if you include it. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
 | ["Achievements"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#achievements) | Plays a music track when you get the specified achievements.
 | ["Event"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#event) | The music track will play when a certain event happens.
-| ["Creative"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#gamemode) | Specify what gamemode(s) you need to be for this music to play.
+| ["Gamemodes"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#gamemodes) | Specify what gamemode(s) you need to be for this music to play.
 | ["Biomes"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biomes) | The music tracks will only play if you are in the specified biomes.
-| ["Biome Types"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biome_types) | The music tracks will only play if you are in the specified forge biome types.
+| ["Biome Types"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#biome-types) | The music tracks will only play if you are in the specified forge biome types.
 | ["Dimensions"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimensions) | The music tracks will only play if you are in the specified dimensions.
-| ["Dimension Blacklist"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimension_blacklist) | The music tracks will **not** play if you are in the specified dimensions. Useful for mods like Mystcraft that add dimensions dynamically (so you can add music tracks that play in those but not the overworld and such).
+| ["Dimension Blacklist"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#dimension-blacklist) | The music tracks will **not** play if you are in the specified dimensions. Useful for mods like Mystcraft that add dimensions dynamically (so you can add music tracks that play in those but not the overworld and such).
 | ["Lighting"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#lighting) | Specify what lighting you want this music to play in.
 | ["Entities"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#entities) | The music tracks will only play if you are within 16 meters of the specified entities.
 | ["Blocks"](https://github.com/Tmtravlr/MusicChoices/wiki/Properties#blocks) | The music tracks will only play if you are within 16 meters of the specified blocks.
