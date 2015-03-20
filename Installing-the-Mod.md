@@ -4,13 +4,17 @@
 
 ***
 
+### Installing the mod
+
+***
+
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
 
 ***
 
-This is just a regular client-side forge mod, but if you're not that familiar with installing forge mods...
+This is just a regular client-side forge mod (make sure not to install it on a server!), but if you're not that familiar with installing forge mods...
 
-1. Install the recommended version of forge for the minecraft version that goes with the version you have of this mod. Here are some instructions on their wiki: http://www.minecraftforge.net/wiki/Installation/Universal
+1. Install the recommended version of forge for the minecraft version that goes with the version of this mod you have. Here are some instructions on the minecraft forge wiki: http://www.minecraftforge.net/wiki/Installation/Universal
 
 2. Run the game with forge once.
 
@@ -22,7 +26,7 @@ This is just a regular client-side forge mod, but if you're not that familiar wi
 
 ***
 
-###### [[Next]()] Setting up the resource pack
+###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
 
 ***
