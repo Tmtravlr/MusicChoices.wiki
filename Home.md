@@ -25,9 +25,9 @@ This mod gives you more control over when and where music tracks play. It lets y
 
 First of all, here are some quick tutorials for setting up the mod.
 
-* Installing the mod  
-* Setting up the resource pack  
-* Adding new music to the resource pack
+* [Installing the mod](https://github.com/Tmtravlr/MusicChoices/wiki/Installing-the-Mod)  
+* [Setting up the resource pack](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)  
+* [Adding new music to the resource pack](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-New-Music-to-the-Resource-Pack)
 
 ***
 
