@@ -8,6 +8,8 @@
 
 ***
 
+###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Installing-the-Mod)] Installing the mod
+###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
 
 ***
