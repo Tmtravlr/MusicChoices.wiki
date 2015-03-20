@@ -8,6 +8,7 @@
 
 ***
 
+###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
 
 ***
