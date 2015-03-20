@@ -6,6 +6,8 @@
 
 Welcome to the Music Choices Wiki! Here I'll provide some instructions and directions about what this mod does and how to use it.
 
+***
+
 Table of Contents:  
 * [Description](https://github.com/Tmtravlr/MusicChoices/wiki#description)
 * [Installing and Setting Up](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)
