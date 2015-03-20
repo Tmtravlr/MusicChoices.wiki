@@ -8,27 +8,7 @@
 
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
-### "Weight"
-
-***
-
-**Description:** The chance of this music track playing (higher means more likely). It's compared to the weights of other music tracks playing in the same situation.
-
-**Type:** integer
-
-**Possible Values:** Integer bigger than 0. Ex: 1, 2, 3, ect.
-
-**Default:** 1
-
-**Example:** `"Weight": 10`
-
-***
-
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
-
-***
-
-### "Overlap"
+### "overlap"
 
 ***
 
@@ -40,7 +20,7 @@
 
 **Default:** false
 
-**Example:** `"Overlap": true`
+**Example:** `"overlap": true`
 
 ***
 
@@ -48,7 +28,7 @@
 
 ***
 
-### "Menu"
+### "menu"
 
 ***
 
@@ -60,7 +40,7 @@
 
 **Default:** false
 
-**Example:** `"Menu": true` 
+**Example:** `"menu": true` 
 
 ***
 
@@ -68,7 +48,7 @@
 
 ***
 
-### "Credits"
+### "credits"
 
 ***
 
@@ -80,7 +60,7 @@
 
 **Default:** false
 
-**Example:** `"Credits": true`
+**Example:** `"credits": true`
 
 ***
 
@@ -88,7 +68,7 @@
 
 ***
 
-### "Boss"
+### "boss"
 
 ***
 
@@ -112,14 +92,14 @@ List of tags in the format
 
 **Example:**  
 ```
-"Boss": 
+"boss": 
 [ 
 	{ 
-		"Entity":"WitherBoss" 
+		"entity":"WitherBoss" 
 	}, 
 	{ 
-		"Entity":"Zombie", 
-		"Data": "{CustomName:"Bob the Destroyer"}"
+		"entity":"Zombie", 
+		"data": "{CustomName:"Bob the Destroyer"}"
 	}
 ]
 ```
@@ -130,7 +110,7 @@ List of tags in the format
 
 ***
 
-### "Victory"
+### "victory"
 
 ***
 
@@ -143,8 +123,8 @@ List of tags in the format
 ```
 [
 	{
-		"Entity": "Entity's Name",
-		"Data": "Entity NBT (optional)"
+		"entity": "Entity's Name",
+		"data": "Entity NBT (optional)"
 	},
 	...
 ]
@@ -154,7 +134,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Victory": 
+"victory": 
 [ 
 	{ 
 		"Entity":"WitherBoss" 
@@ -172,7 +152,7 @@ List of tags in the format
 
 ***
 
-### "Achievements"
+### "achievements"
 
 ***
 
@@ -186,7 +166,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Achievements": 
+"achievements": 
 [ 
 	"achievement.buildWorkBench", 
 	"achievement.diamonds"
@@ -199,22 +179,24 @@ List of tags in the format
 
 ***
 
-### "Event"
+### "event"
 
 ***
 
-**Description:** The music track will play when a certain event happens.
+**Description:** The music track will play when a certain event happens. Note that it works with the biome/dimension/etc. conditions.
 
 **Type:** String
 
 **Possible Values:**  
-"Death" (Plays when you die),  
-"Respawn" (Plays when you respawn after death),  
-"Login" (Plays when you log in)
+"death" (Plays when you die),  
+"respawn" (Plays when you respawn after death),  
+"login" (Plays when you log in),  
+"sunrise" (Plays when the sun rises),  
+"sunset" (Plays when the sun sets)
 
 **Default:** None
 
-**Example:** `"Event": "Login"`
+**Example:** `"event": "login"`
 
 ***
 
@@ -222,26 +204,19 @@ List of tags in the format
 
 ***
 
-### "Gamemodes"
+### "creative"
 
 ***
 
-**Description:** Specify what gamemode(s) you need to be for this music to play.
+**Description:** Specify if you should be in creative mode for this music to play. True means only creative mode, false means only adventure/survival mode, and any means any gamemode.
 
-**Type:** list of integers
+**Type:** String (or boolean)
 
-**Possible Values:** 0, 1, 2 (0 is survival, 1 is creative, and 2 is adventure)
+**Possible Values:** "true", "false", "any"
 
-**Default:** all of them
+**Default:** "any"
 
-**Example:**  
-```
-"Gamemode": 
-[ 
-	1,
-	2
-]
-```
+**Example:** `"creative": "true"`
 
 ***
 
@@ -249,7 +224,7 @@ List of tags in the format
 
 ***
 
-### "Biomes"
+### "biomes"
 
 ***
 
@@ -263,7 +238,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Biomes":
+"biomes":
 [
 	"Ocean",
 	"River"
@@ -276,7 +251,7 @@ List of tags in the format
 
 ***
 
-### "Biome Types"
+### "biome types"
 
 ***
 
@@ -290,7 +265,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Biome Types":
+"biome types":
 [
 	"DENSE",
 	"JUNGLE"
@@ -303,11 +278,11 @@ List of tags in the format
 
 ***
 
-### "Dimensions"
+### "dimensions"
 
 ***
 
-**Description:** The music tracks will only play if you are in the specified dimension.
+**Description:** The music tracks will only play if you are in the specified dimensions.
 
 **Type:** list of integers
 
@@ -317,7 +292,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Dimensions":
+"dimensions":
 [
 	-1,
 	1
@@ -330,7 +305,7 @@ List of tags in the format
 
 ***
 
-### "Dimension Blacklist"
+### "dimension blacklist"
 
 ***
 
@@ -344,7 +319,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Dimension Blacklist":
+"dimension blacklist":
 [
 	-1,
 	0
@@ -357,24 +332,24 @@ List of tags in the format
 
 ***
 
-### "Lighting"
+### "lighting"
 
 ***
 
-**Description:** Specify what lighting you want this music to play in.
+**Description:** Specify what lighting you want this music to play in. Sun and Moon will specifically play in daylight and moonlight, and Light and Dark will play in light and dark areas when not in sunlight/moonlight (so indoors/underground).
 
 **Type:** list of Strings
 
-**Possible Values:** "Sun", "Moon", "Dark", "Light" (torches, lava, glowstone, etc.)
+**Possible Values:** "sun", "moon", "dark", "light"
 
 **Default:** All of them
 
 **Example:**  
 ```
-"Lighting":
+"lighting":
 [
-	"Sun",
-	"Light"
+	"sun",
+	"light"
 ]
 ```
 
@@ -384,11 +359,78 @@ List of tags in the format
 
 ***
 
-### "Entities"
+### "weather"
 
 ***
 
-**Description:** The music tracks will only play if you are within 16 meters of the specified entities.
+**Description:** Specify what weather you want this music to play in. Note that it doesn't matter if you are in a snowy area or desert, it depends on the internal weather (what you get when you use /weather rain and such).
+
+**Type:** list of Strings
+
+**Possible Values:** "rain", "storm", "clear"
+
+**Default:** All of them
+
+**Example:**  
+```
+"lighting":
+[
+	"rain",
+	"storm"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
+
+### "height minimum"
+
+***
+
+**Description:** Specify the minimum height you want this music to play in.
+
+**Type:** Integer
+
+**Possible Values:** smallest integer value to largest integer value
+
+**Default:** smallest integer value
+
+**Example:** `"height minimum": 32`
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
+
+### "height max"
+
+***
+
+**Description:** Specify the maximum height you want this music to play in.
+
+**Type:** Integer
+
+**Possible Values:** smallest integer value to largest integer value
+
+**Default:** largest integer value
+
+**Example:** `"height maximum": 64`
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
+
+### "entities"
+
+***
+
+**Description:** The music tracks will only play if you are within roughly 16 meters of the specified entities.
 
 **Type:** list of Strings
 
@@ -398,7 +440,7 @@ List of tags in the format
 
 **Example:**  
 ```
-"Entities": 
+"entities": 
 [
 	"Creeper",
 	"Villager"
@@ -411,11 +453,11 @@ List of tags in the format
 
 ***
 
-### "Blocks"
+### "blocks"
 
 ***
 
-**Description:** The music tracks will only play if you are within 16 meters of the specified blocks.
+**Description:** The music tracks will only play if you are within roughly 16 meters of the specified blocks.
 
 **Type:** list of Strings
 
@@ -425,10 +467,10 @@ List of tags in the format
 
 **Example:**  
 ```
-"Blocks": 
+"blocks": 
 [
 	"minecraft:emerald_ore",
-	"minecraft:diamond_ore"
+	"minecraft:pumpkin"
 ]
 ```
 
