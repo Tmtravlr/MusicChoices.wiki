@@ -8,6 +8,7 @@
 
 ***
 
+###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-Options-to-the-Resource-Pack)] Adding options to the resource pack
 ###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
 
@@ -166,12 +167,11 @@ To add new music to the resource pack, you will have to do two things. Firstly, 
 }
 ```
 
-9.) Finally, you can change the options for the mod through the resource pack as well. You can override those options through the config files (for testing purposes), but if you do share your resource pack with the public, it could be useful to write them here.
-
-Sorry, options stuff isn't set up yet. =) Just use the config file for now. 
+9.) Finally, you can change the options for the mod through the resource pack, which is covered it the next page... 
 
 ***
 
+###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-Options-to-the-Resource-Pack)] Adding options to the resource pack
 ###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
 
