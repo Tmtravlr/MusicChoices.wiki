@@ -72,24 +72,22 @@
 
 ***
 
-**Description:** This music track will play when you fight a boss of the specified NBT if you include it. The track will play when you look at the boss and will continue until you move away from the boss or you kill it.
+**Description:** This music track will play when you fight a boss of the specified NBT. The track will play when you look at the boss and will continue until you move away from the boss or you kill it.
 
-**Type:** string
+**Type:** list of strings
 
 **Possible Values:**  
-String representing the entity's NBT values. Note that the mod will try to find a match for all the entity tags present. The entity type can (but doesn't have to!) be present as id:<Entity Type>.
+List of strings representing the entities' NBT values. Note that the mod will try to find a match for all the entity tags present. The entity type can (but doesn't have to!) be present as `id:<Entity Type>`.
 
 **Default:** Empty
 
 **Example:**  
 ```
-"boss": "{id:WitherBoss}"
-```
-
-or also
-
-```
-"boss": "{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
+"boss": 
+[
+	"{id:WitherBoss}",
+	"{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
+]
 ```
 
 ***
@@ -102,24 +100,22 @@ or also
 
 ***
 
-**Description:** This music track will play when you kill a boss of the specified type and NBT if you include it. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
+**Description:** This music track will play when you kill a boss of the specified NBT. Plays when the tracked boss dies. Could be a "conclusion" victory jingle for the above boss music.
 
-**Type:** string
+**Type:** list of strings
 
 **Possible Values:**  
-String representing the entity's NBT values. Note that the mod will try to find a match for all the entity tags present. The entity type can (but doesn't have to!) be present as id:<Entity Type>.
+List of strings representing the entities' NBT values. Note that the mod will try to find a match for all the entity tags present. The entity type can (but doesn't have to!) be present as id:`<Entity Type>`.
 
 **Default:** Empty
 
 **Example:**  
 ```
-"victory": "{id:WitherBoss}"
-```
-
-or also
-
-```
-"victory": "{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
+"victory": 
+[
+	"{id:WitherBoss}",
+	"{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
+]
 ```
 
 ***
