@@ -68,7 +68,7 @@ Here is a list of all of the options you can add in the sounds.json file. Note t
 | -----------------------------------| -------------- | ------- | -----------:|
 | maximum background tracks          | Integer, > 0   | 3       | The maximum number of background tracks that can play at once (only one will be at full volume at a time).
 | maximum overtop tracks             | Integer, > 0   | 1       | The maximum number of tracks that can play over top of the background music at once.
-| background fade                    | Float, > 0.0001 and <= 1.0| 0.4f    | How much the background music will fade to when something is playing over top of it. Note this is only when 'overtop' is true; otherwise it will fade to almost nothing.
+| background fade                    | Float, > 0.0001 and <= 1.0| 0.4    | How much the background music will fade to when something is playing over top of it. Note this is only when 'overtop' is true; otherwise it will fade to almost nothing.
 | fade strength                      | Integer, > 0   | 5       | How fast the background music fades when it changes volume.
 | menu music delay minimum           | Integer, >= 0  | 20      | Minimum menu music delay.
 | menu music delay maximum           | Integer, >= 0  | 600     | Maximum menu music delay.
