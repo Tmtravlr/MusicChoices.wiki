@@ -23,7 +23,7 @@ To add new music to the resource pack, you will have to do two things. Firstly, 
 }
 ```
 
-2.) Then, inside those curly braces, add an entry like this:
+2.) Then, inside those curly braces, add an entry like this (note that the "mch.achievement" could be anything except "options"):
 ```
 {
 
