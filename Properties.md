@@ -26,6 +26,24 @@
 
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
+### "priority"
+
+***
+
+**Description:** This is the priority of this song being chosen. If multiple songs can play in a certain scenario, a song with a higher priority will always be chosen.
+
+**Type:** integer
+
+**Possible Values:** any integer > 0
+
+**Default:** 1
+
+**Example:** `"priority": 2`
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
 ***
 
 ### "menu"
@@ -94,6 +112,32 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
+### "boss stop"
+
+***
+
+**Description:** This music track will play when the above boss music ends without a victory (when the entity despawns or moves into an unloaded area).
+
+**Type:** list of strings
+
+**Possible Values:**  
+List of strings representing the entities' NBT values. Note that the mod will try to find a match for all the entity tags present. The entity type can (but doesn't have to!) be present as `id:<Entity Type>`.
+
+**Default:** Empty
+
+**Example:**  
+```
+"boss stop": 
+[
+	"{id:WitherBoss}",
+	"{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
 ***
 
 ### "victory"
@@ -115,6 +159,84 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 [
 	"{id:WitherBoss}",
 	"{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+### "battle"
+
+***
+
+**Description:** This music track will play when fighting a certain type of mob. The track will play when you hit the entity or the entity hits you, and will continue as long as there are entities of that type within a certain distance of you (by default 8 blocks).
+
+**Type:** list of strings
+
+**Possible Values:**  
+List of entity IDs.
+
+**Default:** Empty
+
+**Example:**  
+```
+"battle": 
+[
+	"Zombie",
+	"Silverfish"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+### "battle blacklist"
+
+***
+
+**Description:** This battle track will play when fighting every entity (well, by default only monsters) _except_ the entities in this list.
+
+**Type:** list of strings
+
+**Possible Values:**  
+List of entity IDs.
+
+**Default:** Empty
+
+**Example:**  
+```
+"battle blacklist": 
+[
+	"Zombie",
+	"Silverfish"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+### "battle stop"
+
+***
+
+**Description:** This music track will play when you finish fighting a certain type of mob and the battle music ends (regardless of why it ends).
+
+**Type:** list of strings
+
+**Possible Values:**  
+List of entity IDs.
+
+**Default:** Empty
+
+**Example:**  
+```
+"battle stop": 
+[
+	"Zombie",
+	"Silverfish"
 ]
 ```
 
@@ -308,20 +430,33 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ***
 
-**Description:** Specify what lighting you want this music to play in. Sun and Moon will specifically play in daylight and moonlight, and Light and Dark will play in light and dark areas when not in sunlight/moonlight (so indoors/underground).
+**Description:** Specify what lighting you want this music to play in. Music marked "day" and "night" will play during daytime and nighttime repsectively (regardless of place or light level). "sun" and "moon" will specifically play in daylight and moonlight, and "light" and "dark" will play in light and dark areas when not in sunlight/moonlight (so indoors/underground).
 
 **Type:** list of Strings
 
-**Possible Values:** "sun", "moon", "dark", "light"
+**Possible Values:** "day", "night", "sun", "moon", "light", "dark"
 
 **Default:** All of them
 
 **Example:**  
+This will play in any light level, but only during the day:  
 ```
 "lighting":
 [
+	"day",
 	"sun",
-	"light"
+	"moon",
+	"light",
+	"dark"
+]
+```
+
+This will only play in moonlight at night:  
+```
+"lighting":
+[
+	"night",
+	"moon"
 ]
 ```
 
@@ -335,7 +470,7 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ***
 
-**Description:** Specify what weather you want this music to play in. Note that it doesn't matter if you are in a snowy area or desert, it depends on the internal weather (what you get when you use /weather rain and such).
+**Description:** Specify what weather you want this music to play in. Note that it doesn't matter if you are in a snowy area or desert, it depends on the global weather (what you get when you use /weather rain and such).
 
 **Type:** list of Strings
 
@@ -391,60 +526,6 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 **Default:** largest integer value
 
 **Example:** `"height maximum": 64`
-
-***
-
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
-
-***
-
-### "entities"
-
-***
-
-**Description:** The music tracks will only play if you are within roughly 16 meters of the specified entities.
-
-**Type:** list of Strings
-
-**Possible Values:** All the entity ids
-
-**Default:** Empty
-
-**Example:**  
-```
-"entities": 
-[
-	"Creeper",
-	"Villager"
-]
-```
-
-***
-
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
-
-***
-
-### "blocks"
-
-***
-
-**Description:** The music tracks will only play if you are within roughly 16 meters of the specified blocks.
-
-**Type:** list of Strings
-
-**Possible Values:** All the block ids
-
-**Default:** Empty
-
-**Example:**  
-```
-"blocks": 
-[
-	"minecraft:emerald_ore",
-	"minecraft:pumpkin"
-]
-```
 
 ***
 
