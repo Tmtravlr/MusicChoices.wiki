@@ -345,6 +345,33 @@ List of entity IDs.
 
 ***
 
+### "biome blacklist"
+
+***
+
+**Description:** The music tracks will _not_ play if you are in the specified biomes.
+
+**Type:** list of Strings
+
+**Possible Values:** Any biome names
+
+**Default:** Empty
+
+**Example:**  
+```
+"biome blacklist":
+[
+	"Sky",
+	"Flower Forest"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
+
 ### "biome types"
 
 ***
@@ -363,6 +390,34 @@ List of entity IDs.
 [
 	"DENSE",
 	"JUNGLE"
+]
+```
+
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
+
+### "biome type blacklist"
+
+***
+
+**Description:** The music tracks will _not_ play if you are in the specified forge biome types.
+
+**Type:** list of Strings
+
+**Possible Values:** "HOT", "COLD", "SPARSE", "DENSE", "WET", "DRY", "SAVANNA", "CONIFEROUS", "JUNGLE", "SPOOKY", "DEAD", "LUSH", "NETHER", "END", "MUSHROOM", "MAGICAL", "OCEAN", "RIVER", "WATER", "MESA", "FOREST", "PLAINS", "MOUNTAIN", "HILLS", "SWAMP", "SANDY", "SNOWY", "WASTELAND", "BEACH"
+
+**Default:** All biome types
+
+**Example:**  
+```
+"biome type blacklist":
+[
+	"RIVER",
+	"OCEAN",
+	"WATER"
 ]
 ```
 
