@@ -434,7 +434,13 @@ List of entity IDs.
 
 **Type:** list of Strings
 
-**Possible Values:** "day", "night", "sun", "moon", "light", "dark"
+**Possible Values:**  
+"day" (Plays when it's day),  
+"night" (Plays when it's night),  
+"sun" (Plays when you are standing in sunlight),  
+"moon" (Plays when you are standing in moonlight),  
+"light" (Plays when you are standing in "artifical" torch/glowstone/ect. light),  
+"dark" (Plays when you are standing in darkness)
 
 **Default:** All of them
 
