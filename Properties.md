@@ -485,13 +485,11 @@ List of entity IDs.
 
 ***
 
-**Description:** Specify what lighting you want this music to play in. Music marked "day" and "night" will play during daytime and nighttime repsectively (regardless of place or light level). "sun" and "moon" will specifically play in daylight and moonlight, and "light" and "dark" will play in light and dark areas when not in sunlight/moonlight (so indoors/underground).
+**Description:** Specify what lighting you want this music to play in. "sun" and "moon" will specifically play in daylight and moonlight, and "light" and "dark" will play in light and dark areas when not in sunlight/moonlight (so indoors/underground).
 
 **Type:** list of Strings
 
 **Possible Values:**  
-"day" (Plays when it's day),  
-"night" (Plays when it's night),  
 "sun" (Plays when you are standing in sunlight),  
 "moon" (Plays when you are standing in moonlight),  
 "light" (Plays when you are standing in "artifical" torch/glowstone/ect. light),  
@@ -499,25 +497,40 @@ List of entity IDs.
 
 **Default:** All of them
 
-**Example:**  
-This will play in any light level, but only during the day:  
+**Example:** 
 ```
 "lighting":
 [
-	"day",
 	"sun",
-	"moon",
-	"light",
-	"dark"
+	"light"
 ]
 ```
 
-This will only play in moonlight at night:  
+***
+
+###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
+
+### "time"
+
+***
+
+**Description:** Specify what time you want this music to play. Music marked "day" will play during the day and "night" will play during the night.
+
+**Type:** list of Strings
+
+**Possible Values:**  
+"day",  
+"night"
+
+**Default:** Both
+
+**Example:**  
 ```
-"lighting":
+"time":
 [
-	"night",
-	"moon"
+	"day"
 ]
 ```
 
