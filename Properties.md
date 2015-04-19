@@ -587,7 +587,7 @@ List of entity IDs.
 
 ***
 
-### "height max"
+### "height maximum"
 
 ***
 
